@@ -1,16 +1,21 @@
-## Hi there 👋
+# João Manuel De Carlo
 
-<!--
-**joaomdecarlo-portfolio/joaomdecarlo-portfolio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profissional de Tecnologia da Informação com experiência em análise de negócios, levantamento de requisitos, processos, BI e gestão do conhecimento.
 
-Here are some ideas to get you started:
+## Competências
+- Análise de Negócios e Requisitos
+- Modelagem e Melhoria de Processos
+- BI e Indicadores
+- Qualidade de Dados
+- Automação e Integração de Sistemas
+- Gestão do Conhecimento
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+SQL | Power BI | Metabase | n8n | Git | APIs REST
+
+## Projetos Pessoais
+
+Em desenvolvimento.
+
+## Contato
+LinkedIn: https://www.linkedin.com/in/joaomdecarlo
